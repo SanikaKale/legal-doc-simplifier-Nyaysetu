@@ -313,5 +313,22 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Flask community for the web framework
 
 ---
+Screenshots:
 
 
+<img width="1914" height="968" alt="Screenshot 2025-10-10 180908" src="https://github.com/user-attachments/assets/c4e5c568-bcf1-4727-a139-695dbc3b048b" />
+
+
+<img width="1657" height="884" alt="Screenshot 2025-10-10 181129" src="https://github.com/user-attachments/assets/1b633125-204e-468b-abb6-04c42be93c60" />
+
+
+<img width="1917" height="971" alt="Screenshot 2025-10-10 181141" src="https://github.com/user-attachments/assets/f02138ae-de6d-4e8c-a227-4ae8e68edfca" />
+
+
+<img width="1916" height="926" alt="Screenshot 2025-10-10 181204" src="https://github.com/user-attachments/assets/48d6ef2a-6028-4e2e-ada3-d9cf5b0b945f" />
+
+
+<img width="1916" height="941" alt="Screenshot 2025-10-10 181642" src="https://github.com/user-attachments/assets/0e8e2969-6780-4f7e-a8ca-d21875d565a5" />
+
+
+<img width="1919" height="969" alt="Screenshot 2025-10-10 183319" src="https://github.com/user-attachments/assets/68492cd5-682f-4dff-8f58-609e77ff3c1f" />
