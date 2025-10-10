@@ -1,0 +1,12 @@
+flask==2.3.3
+transformers==4.35.0
+torch==2.1.0
+python-docx==0.8.11
+PyPDF2==3.0.1
+huggingface-hub==0.19.4
+werkzeug==2.3.7
+gunicorn==21.2.0
+numpy>=1.25.2
+sentencepiece>=0.1.99
+accelerate>=0.20.0
+requests>=2.31.0
